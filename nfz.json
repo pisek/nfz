@@ -1,0 +1,21 @@
+{
+  "wizyty": [
+    {
+      "currentDate": "2024-03-29",
+      "case": "",
+      "benefit": "?????",
+      "province": "",
+      "locality": "",
+      "page": "",
+      "provider": "????",
+      "street": ""
+    }
+  ],
+  "mail": {
+    "host": "poczta.o2.pl",
+    "port": "465",
+    "username": "",
+    "password": "",
+    "to": ""
+  }
+}
